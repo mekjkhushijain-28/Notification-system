@@ -17,7 +17,7 @@ const SENDGRID_KEY = defineString("SENDGRID_KEY");
 // Global options
 setGlobalOptions({ maxInstances: 10 });
 
-/**
+/* 
  * Test email function
  * URL will be shown after deploy
  */
